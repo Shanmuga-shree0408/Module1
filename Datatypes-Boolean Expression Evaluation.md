@@ -1,7 +1,4 @@
 
-print("a is",a)
-print("b is",b)
-print("c:",c)
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
 ## 🎯 Aim
